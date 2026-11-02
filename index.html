@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f6f1">
+  <meta name="description" content="Krishna Singoju Photography. Thoughtful photography, honest moments, and stories told through light.">
+  <title>Krishna Singoju Photography | Stories in Light</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="Krishna Singoju Photography home">
+      <span class="brand-mark">KS</span>
+      <span class="brand-name">Krishna Singoju <small>PHOTOGRAPHY</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#work">Selected work</a>
+      <a href="#about">About</a>
+      <a href="#services">What I do</a>
+      <a href="#contact">Contact</a>
+      <a class="nav-cta" href="#contact">Book a session <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-wrap">
+      <div class="eyebrow-row">
+        <span class="eyebrow"><i></i> PHOTOGRAPHY · VISUAL STORIES</span>
+        <span class="eyebrow-note">Based in India · Available for travel</span>
+      </div>
+      <h1>Stories worth<br> <em>remembering.</em></h1>
+      <p class="hero-intro">I’m Krishna. I make photographs that hold on to the feeling of a moment, long after it has passed.</p>
+      <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=2200&q=88" alt="A couple celebrating together in a warm outdoor setting">
+        <div class="hero-image-shade"></div>
+        <div class="hero-caption">
+          <div><span class="micro-label">THE ART OF PRESENCE</span><h2>Real moments. Beautifully remembered.</h2></div>
+          <a href="#work" class="light-link">Explore the work <span>↓</span></a>
+        </div>
+      </div>
+      <div class="hero-bottom"><span>01 / A PERSONAL APPROACH</span><span>LIGHT · PEOPLE · STORIES</span></div>
+    </section>
+
+    <section class="intro-band" id="about">
+      <div class="section-wrap intro-grid">
+        <div class="intro-copy">
+          <span class="section-kicker">A LITTLE ABOUT THE WORK</span>
+          <h2>Photography is not just what you see. It’s what you <em>feel.</em></h2>
+          <p>My approach is simple: pay attention, find the light, and let people be themselves. From the big celebrations to the quiet in-between moments, I create photographs that feel personal, natural, and timeless.</p>
+          <a class="text-link" href="#contact">Let’s create something <span>↗</span></a>
+        </div>
+        <figure class="about-photo">
+          <img src="https://images.unsplash.com/photo- fotógrafo" alt="Photographer working with a camera" onerror="this.src='https://images.unsplash.com/photo-1452587925148-ce544e77e70d?auto=format&fit=crop&w=1000&q=85'">
+          <figcaption><span>KRISHNA SINGOJU</span><span>PHOTOGRAPHER</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="work-section section-wrap" id="work">
+      <div class="section-heading">
+        <div><span class="section-kicker">THE PORTFOLIO</span><h2>Selected <em>stories.</em></h2></div>
+        <p>A collection of moments, people, places, and details worth keeping.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Filter photographs">
+        <button class="filter-btn active" data-filter="all">All work</button>
+        <button class="filter-btn" data-filter="weddings">Weddings</button>
+        <button class="filter-btn" data-filter="portraits">Portraits</button>
+        <button class="filter-btn" data-filter="events">Events</button>
+        <button class="filter-btn" data-filter="travel">Travel</button>
+      </div>
+      <div class="gallery" id="gallery">
+        <!-- Replace image URLs, titles and categories in script.js. -->
+        <article class="gallery-card gallery-wide" data-category="weddings">
+          <button class="photo-open" aria-label="Open photograph: The beginning"><img src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=1500&q=85" alt="Wedding couple standing together outdoors"><span class="photo-zoom">VIEW ↗</span></button>
+          <div class="card-meta"><div><h3>The beginning</h3><p>WEDDINGS · 01</p></div><span>01</span></div>
+        </article>
+        <article class="gallery-card gallery-tall" data-category="portraits">
+          <button class="photo-open" aria-label="Open photograph: Quiet confidence"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1000&q=85" alt="Natural light portrait"><span class="photo-zoom">VIEW ↗</span></button>
+          <div class="card-meta"><div><h3>Quiet confidence</h3><p>PORTRAITS · 02</p></div><span>02</span></div>
+        </article>
+        <article class="gallery-card gallery-half" data-category="events">
+          <button class="photo-open" aria-label="Open photograph: The celebration"><img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=1200&q=85" alt="Elegant celebration table and event details"><span class="photo-zoom">VIEW ↗</span></button>
+          <div class="card-meta"><div><h3>The celebration</h3><p>EVENTS · 03</p></div><span>03</span></div>
+        </article>
+        <article class="gallery-card gallery-half" data-category="travel">
+          <button class="photo-open" aria-label="Open photograph: Somewhere, slowly"><img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1200&q=85" alt="Mountain landscape reflected in a lake"><span class="photo-zoom">VIEW ↗</span></button>
+          <div class="card-meta"><div><h3>Somewhere, slowly</h3><p>TRAVEL · 04</p></div><span>04</span></div>
+        </article>
+        <article class="gallery-card gallery-wide" data-category="weddings">
+          <button class="photo-open" aria-label="Open photograph: A day to keep"><img src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=1500&q=85" alt="Wedding celebration and couple"><span class="photo-zoom">VIEW ↗</span></button>
+          <div class="card-meta"><div><h3>A day to keep</h3><p>WEDDINGS · 05</p></div><span>05</span></div>
+        </article>
+        <article class="gallery-card gallery-tall" data-category="portraits">
+          <button class="photo-open" aria-label="Open photograph: In their element"><img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=1000&q=85" alt="Outdoor portrait of a man"><span class="photo-zoom">VIEW ↗</span></button>
+          <div class="card-meta"><div><h3>In their element</h3><p>PORTRAITS · 06</p></div><span>06</span></div>
+        </article>
+      </div>
+      <p class="gallery-note">A few sample photographs are included for layout preview. Replace them with your own work before publishing.</p>
+    </section>
+
+    <section class="services-band" id="services">
+      <div class="section-wrap">
+        <span class="section-kicker">HOW WE CAN WORK TOGETHER</span>
+        <div class="services-layout">
+          <h2>Made for the<br><em>moments that matter.</em></h2>
+          <div class="service-list">
+            <div><span>01</span><h3>Weddings & celebrations</h3><p>Honest, heartfelt coverage of your day and the people who make it yours.</p></div>
+            <div><span>02</span><h3>Portraits</h3><p>Relaxed portraits with natural direction and room for personality.</p></div>
+            <div><span>03</span><h3>Events & stories</h3><p>The atmosphere, details, and spontaneous moments that tell the full story.</p></div>
+            <div><span>04</span><h3>Travel & lifestyle</h3><p>People and places photographed with curiosity and a sense of place.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section section-wrap" id="contact">
+      <span class="section-kicker">THE NEXT FRAME</span>
+      <h2>Have a story<br> <em>in mind?</em></h2>
+      <p>Tell me what you’re planning, what matters to you, and when it’s happening. We’ll take it from there.</p>
+      <div class="contact-actions">
+        <a class="button-dark" id="emailLink" href="mailto:hello@example.com">Start an enquiry <span>↗</span></a>
+        <a class="button-outline" id="whatsappLink" href="https://wa.me/910000000000" target="_blank" rel="noreferrer">WhatsApp <span>↗</span></a>
+      </div>
+      <p class="contact-small">Based in India · Available for selected assignments worldwide</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#top"><span class="brand-mark">KS</span><span class="brand-name">Krishna Singoju <small>PHOTOGRAPHY</small></span></a>
+    <span>© <span id="year"></span> Krishna Singoju Photography</span>
+    <div class="footer-links"><a id="instagramLink" href="https://instagram.com/" target="_blank" rel="noreferrer">Instagram ↗</a><a href="#top">Back to top ↑</a></div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Photograph viewer">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close image">×</button>
+    <button class="lightbox-arrow prev" id="lightboxPrev" aria-label="Previous image">‹</button>
+    <img id="lightboxImage" src="" alt="">
+    <button class="lightbox-arrow next" id="lightboxNext" aria-label="Next image">›</button>
+    <div class="lightbox-caption" id="lightboxCaption"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
