@@ -6,6 +6,7 @@ Static editorial photography portfolio built with HTML5, CSS3, and Vanilla JavaS
 
 - `index.html` — Home page (hero, all selected work, about, studio, bespoke sessions statement, contact & booking)
 - `family-portraits.html`, `weddings-engagements.html`, `maternity-newborn.html`, `events-celebrations.html` — Dedicated portfolio pages per genre
+- `sitemap.xml` & `robots.txt` — XML sitemap and crawler instructions (update base URL if using a custom domain)
 - `css/style.css` — Brand Guide palette variables, local `Cormorant Garamond` & `Jost` typography, responsive masonry, arch framing, and accessible lightbox styles
 - `js/main.js` — Verified `SITE_CONFIG`, shared `PORTFOLIO_ITEMS` gallery catalogue, mobile navigation, keyboard-accessible lightbox, and WhatsApp/email booking form
 - `assets/images/logo.png` — Supplied brand wordmark (used unmodified)
