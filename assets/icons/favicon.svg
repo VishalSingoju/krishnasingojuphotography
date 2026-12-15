@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" fill="#F7F0E4"/>
+  <path d="M12 58V28C12 16.954 20.954 8 32 8C43.046 8 52 16.954 52 28V58" stroke="#B8893B" stroke-width="2"/>
+  <path d="M18 58V29C18 21.268 24.268 15 32 15C39.732 15 46 21.268 46 29V58" stroke="#6B1F2A" stroke-width="2.5"/>
+  <text x="32" y="42" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="600" fill="#6B1F2A" letter-spacing="1">KS</text>
+</svg>

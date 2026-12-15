@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1333" width="1000" height="1333" role="img" aria-label="Seated Studio Portrait placeholder">
+  <rect width="1000" height="1333" fill="#E2D0B6"/>
+  <rect x="44" y="44" width="912" height="1245" fill="none" stroke="#B8893B" stroke-width="1.5" stroke-opacity="0.7"/>
+  <path d="M 356 756 V 579 A 144 144 0 0 1 644 579 V 756 Z" fill="none" stroke="#8A6420" stroke-width="1.5" stroke-opacity="0.55"/>
+  <circle cx="500" cy="587" r="18" fill="none" stroke="#8A6420" stroke-width="1.2" stroke-opacity="0.5"/>
+  <text x="500" y="810" text-anchor="middle" font-family="Georgia, serif" font-size="34" font-weight="500" fill="#6B1F2A">Seated Studio Portrait</text>
+  <text x="500" y="848" text-anchor="middle" font-family="sans-serif" font-size="18" letter-spacing="3" fill="#8A6420">FAMILY &amp; PORTRAITS · 03</text>
+  <text x="500" y="1261" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#555555">Replace with: assets/images/portfolio-family-03.webp</text>
+</svg>

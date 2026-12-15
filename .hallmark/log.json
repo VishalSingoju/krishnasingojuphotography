@@ -1,0 +1,31 @@
+[
+ {
+  "mode": "redesign",
+  "depth": "full",
+  "scope": "site",
+  "shape": "Portfolio Grid",
+  "theme": "brand",
+  "axes": "light/high-contrast-serif/warm",
+  "hero": "Stage",
+  "nav": "edge-aligned",
+  "footer": "mast",
+  "imagery": "placeholders 15",
+  "entry": "css/style.css",
+  "fingerprint": "Left-margin|Asymmetric spans|Hairline|Solid|Margin-aligned|Fade-up stagger",
+  "sections": [
+   "Hero",
+   "Selected work",
+   "About",
+   "Studio",
+   "Custom sessions",
+   "Contact",
+   "Footer"
+  ],
+  "signature": "temple-arch hero portrait beside editorial type",
+  "waived": [
+   "65"
+  ],
+  "prompt": "Krishna Singoju Photography editorial portfolio redesign",
+  "date": "2026-12-15"
+ }
+]

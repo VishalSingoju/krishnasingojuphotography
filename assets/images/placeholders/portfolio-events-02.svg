@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1250" width="1000" height="1250" role="img" aria-label="Family Milestone Gathering placeholder">
+  <rect width="1000" height="1250" fill="#E4D3B8"/>
+  <rect x="44" y="44" width="912" height="1162" fill="none" stroke="#B8893B" stroke-width="1.5" stroke-opacity="0.7"/>
+  <path d="M 356 715 V 538 A 144 144 0 0 1 644 538 V 715 Z" fill="none" stroke="#8A6420" stroke-width="1.5" stroke-opacity="0.55"/>
+  <circle cx="500" cy="546" r="18" fill="none" stroke="#8A6420" stroke-width="1.2" stroke-opacity="0.5"/>
+  <text x="500" y="769" text-anchor="middle" font-family="Georgia, serif" font-size="34" font-weight="500" fill="#6B1F2A">Family Milestone Gathering</text>
+  <text x="500" y="807" text-anchor="middle" font-family="sans-serif" font-size="18" letter-spacing="3" fill="#8A6420">EVENTS &amp; CELEBRATIONS · 10</text>
+  <text x="500" y="1178" text-anchor="middle" font-family="sans-serif" font-size="16" fill="#555555">Replace with: assets/images/portfolio-events-02.webp</text>
+</svg>

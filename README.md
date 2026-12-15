@@ -1,77 +1,25 @@
-# Krishna Singoju Photography
+# Krishna Singoju Photography — Sreeram Portrait Studio
 
-A responsive, static photography portfolio based on the supplied Google Stitch editorial design.
+Static editorial photography portfolio built with HTML5, CSS3, and Vanilla JavaScript, following the supplied **Krishna Singoju Photography Brand Guide** (`Golden Hour Heirlooms`).
 
-## Run locally
+## Project Structure
 
-No build tools or package installation required.
+- `index.html` — Home page (hero, all selected work, about, studio, bespoke sessions statement, contact & booking)
+- `family-portraits.html`, `weddings-engagements.html`, `maternity-newborn.html`, `events-celebrations.html` — Dedicated portfolio pages per genre
+- `css/style.css` — Brand Guide palette variables, local `Cormorant Garamond` & `Jost` typography, responsive masonry, arch framing, and accessible lightbox styles
+- `js/main.js` — Verified `SITE_CONFIG`, shared `PORTFOLIO_ITEMS` gallery catalogue, mobile navigation, keyboard-accessible lightbox, and WhatsApp/email booking form
+- `assets/images/logo.png` — Supplied brand wordmark (used unmodified)
+- `assets/images/placeholders/` — Clearly labelled archival placeholder plates (replace with real photographs before publishing)
+- `assets/icons/` — Custom SVG favicon, corner motif, and social icons
+- `assets/fonts/` — Local `.woff2` files for `Cormorant Garamond` and `Jost`
 
-1. Extract the ZIP.
-2. Open the project folder in VS Code.
-3. Open `index.html` in your browser, or use the VS Code **Live Server** extension.
-4. Edit the files and refresh the browser.
+## Before Publishing Checklist
 
-## Customise before publishing
-
-### 1. Contact details
-Open `script.js` and update:
-
-- `email`
-- `whatsapp` (country code + phone number, digits only)
-- `instagram`
-
-### 2. Your photographs
-Replace the sample image URLs in `index.html` with your own image paths or hosted image URLs. For local images:
-
-1. Create an `images` folder.
-2. Copy your photographs into it.
-3. Change an image source to a path such as `images/wedding-01.jpg`.
-
-Use compressed WebP/JPG images for faster loading. Keep original high-resolution files backed up separately.
-
-### 3. Portfolio categories and captions
-Each gallery card has a `data-category` value. Supported filters are:
-
-- `weddings`
-- `portraits`
-- `events`
-- `travel`
-
-To add a photograph, duplicate a `<article class="gallery-card ...">` block in `index.html`, set its category, image, title, and caption.
-
-### 4. Brand text and colours
-Edit the text directly in `index.html`. Change the CSS variables at the top of `styles.css` to adjust the palette.
-
-## Deploy
-
-### Netlify
-1. Sign in to Netlify.
-2. Choose **Add new site → Deploy manually**.
-3. Drag the extracted project folder into the deploy area.
-
-### Vercel
-1. Push this folder to a GitHub repository.
-2. Import the repository in Vercel.
-3. Set Framework Preset to **Other**.
-4. Leave the build command empty and set the output directory to `.`.
-5. Deploy.
-
-### GitHub Pages
-1. Push the project to a GitHub repository.
-2. Open **Settings → Pages**.
-3. Select the `main` branch and `/ (root)` folder.
-4. Save.
-
-## Project files
-
-- `index.html` — page structure and portfolio content
-- `styles.css` — responsive layout, typography, colours, and styling
-- `script.js` — contact links, mobile menu, category filters, and image lightbox
-
-## Before launch checklist
-
-- [ ] Replace every sample photograph with images you have permission to publish.
-- [ ] Update email, WhatsApp, and Instagram in `script.js`.
-- [ ] Update the page description and page title if needed.
-- [ ] Test on a phone and desktop.
-- [ ] Check all links and image loading.
+1. **Contact & Social Details (`js/main.js`)**: Configured for Krishna Singoju (`+91 94403 21842`, `krishnasingoju@gmail.com`, `@krishnasingoju_photography`, WhatsApp `919440321842`). Update `SITE_CONFIG` in `js/main.js` if any details change.
+2. **Studio Street Address (`index.html`)**: Replace `[Editable placeholder: Add street address & landmark]` in `#studio` if you want your exact street address listed.
+3. **Replace Placeholder Photographs**:
+   - Export compressed `.avif` and `.webp` sizes (plus `.jpg` fallback if needed) into `assets/images/`.
+   - Update `PORTFOLIO_ITEMS` in `js/main.js` (this updates both All Work on `index.html` and the dedicated genre pages) as well as the Hero, About, and Studio `<picture>` blocks in `index.html`, keeping explicit `width` and `height` attributes matching your real photo aspect ratios.
+4. **Deploy to GitHub Pages**:
+   - Push the repository to GitHub.
+   - In **Settings → Pages**, deploy from the `main` branch and `/ (root)` directory.
